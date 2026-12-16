@@ -70,6 +70,16 @@ My GitHub Universe Conference badge from 2025, customized to display my GitHub p
   </a>
 </p>
 
+## 🏆 Recognition
+
+<p align="center">
+  <a href="https://cybereinforce.com/community/cve-hall-of-fame/u/ranjiGT">
+    <img alt="Cybereinforce 2026 CVE Hall of Fame: Ranji Raj ranked 114th among 6,991 researchers, with 27 published CVEs" src="./assets/cybereinforce-cve-hall-of-fame.png" width="100%"/>
+  </a>
+  <br>
+  <sub><strong>#114 of 6,991 researchers in 2026</strong> · 27 published CVEs · <a href="https://lnkd.in/p/eAbvSus">LinkedIn announcement</a></sub>
+</p>
+
 ## Certifications
 
 <p align="center">
